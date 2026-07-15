@@ -1,0 +1,1 @@
+End-to-end Starbucks sales data analytics project featuring data cleaning, exploratory data analysis (EDA), SQL queries, interactive dashboards, business insights, and predictive modeling using Python, Power BI, and machine learning.
